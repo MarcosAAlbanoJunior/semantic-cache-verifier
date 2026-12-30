@@ -20,7 +20,7 @@ public final class RuleBasedVerifier implements Verifier {
 
     /** As regras para português do Brasil, na ordem em que rodam. */
     public static RuleBasedVerifier portuguese() {
-        return new RuleBasedVerifier(List.of(new NegationRule(), new TemporalRule(), new OppositeActionRule()));
+        return new RuleBasedVerifier(List.of(new NegationRule(), new TemporalRule(), new OppositeActionRule(), new NumberRule()));
     }
 
     @Override

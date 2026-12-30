@@ -13,8 +13,8 @@ class QuestionTest {
 
     @Test
     void numbersMoneyAndHyphenatedWordsStayWhole() {
-        assertThat(Question.of("Frete de R$ 19,90 na segunda-feira, 1.000 pontos ou 12x?").tokens())
-                .containsExactly("frete", "de", "r$", "19,90", "na", "segunda-feira", "1.000", "pontos", "ou", "12x");
+        assertThat(Question.of("Frete de R$ 19,90 na segunda-feira, 1.000 pontos, 10% ou 12x?").tokens())
+                .containsExactly("frete", "de", "r$", "19,90", "na", "segunda-feira", "1.000", "pontos", "10%", "ou", "12x");
     }
 
     @Test

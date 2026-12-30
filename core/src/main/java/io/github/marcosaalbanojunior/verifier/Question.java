@@ -14,7 +14,7 @@ import java.util.regex.Pattern;
 public final class Question {
 
     private static final Pattern TOKEN = Pattern.compile(
-            "[rR]\\$|\\d+(?:[.,]\\d+)*\\p{L}*|\\p{L}+(?:-\\p{L}+)*");
+            "[rR]\\$|\\d+(?:[.,]\\d+)*(?:\\p{L}+|%)?|\\p{L}+(?:-\\p{L}+)*");
     private static final Pattern ACCENTS = Pattern.compile("\\p{M}");
 
     private final String text;
