@@ -1,1 +1,7 @@
 # semantic-cache-verifier
+
+Verificador de cache semântico em português do Brasil, para a JVM. Recebe duas perguntas e responde se a resposta de uma pode ser reaproveitada para a outra.
+
+- [Roadmap](ROADMAP.md)
+- [Decisões (ADRs)](docs/adr)
+- [Como contribuir](CONTRIBUTING.md)
