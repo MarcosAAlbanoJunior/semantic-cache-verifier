@@ -1,0 +1,63 @@
+{"id": "neg-001", "a": "Posso cancelar o pedido depois do envio?", "b": "Não posso cancelar o pedido depois do envio?", "reaproveitar": false, "categoria": "negacao", "origem": "mantenedor"}
+{"id": "neg-004", "a": "Quais cidades recebem entrega expressa?", "b": "Quais cidades não recebem entrega expressa?", "reaproveitar": false, "categoria": "negacao", "origem": "mantenedor"}
+{"id": "neg-005", "a": "O que fazer quando o boleto foi pago?", "b": "O que fazer quando o boleto não foi pago?", "reaproveitar": false, "categoria": "negacao", "origem": "mantenedor"}
+{"id": "neg-007", "a": "Posso trocar um produto com etiqueta?", "b": "Posso trocar um produto sem etiqueta?", "reaproveitar": false, "categoria": "negacao", "origem": "mantenedor"}
+{"id": "neg-008", "a": "Em quais casos o frete é cobrado?", "b": "Em quais casos o frete nunca é cobrado?", "reaproveitar": false, "categoria": "negacao", "origem": "mantenedor"}
+{"id": "neg-009", "a": "Quais itens podem ser devolvidos?", "b": "Quais itens não podem ser devolvidos?", "reaproveitar": false, "categoria": "negacao", "origem": "mantenedor"}
+{"id": "neg-010", "a": "O cupom funciona em produtos com desconto?", "b": "O cupom funciona em produtos sem desconto?", "reaproveitar": false, "categoria": "negacao", "origem": "mantenedor"}
+{"id": "tem-003", "a": "Quais ofertas estão valendo hoje?", "b": "Quais ofertas estarão valendo amanhã?", "reaproveitar": false, "categoria": "tempo", "origem": "mantenedor"}
+{"id": "tem-004", "a": "O que acontece se eu pagar antes do vencimento?", "b": "O que acontece se eu pagar depois do vencimento?", "reaproveitar": false, "categoria": "tempo", "origem": "mantenedor"}
+{"id": "tem-005", "a": "Qual foi o total das minhas compras ontem?", "b": "Qual foi o total das minhas compras hoje?", "reaproveitar": false, "categoria": "tempo", "origem": "mantenedor"}
+{"id": "tem-006", "a": "A loja abre de manhã no sábado?", "b": "A loja abre à noite no sábado?", "reaproveitar": false, "categoria": "tempo", "origem": "mantenedor"}
+{"id": "tem-007", "a": "Quanto gastei neste mês na loja?", "b": "Quanto gastei no mês passado na loja?", "reaproveitar": false, "categoria": "tempo", "origem": "mantenedor"}
+{"id": "tem-008", "a": "Posso trocar o presente antes do Natal?", "b": "Posso trocar o presente depois do Natal?", "reaproveitar": false, "categoria": "tempo", "origem": "mantenedor"}
+{"id": "tem-010", "a": "Qual o horário de atendimento na segunda-feira?", "b": "Qual o horário de atendimento na sexta-feira?", "reaproveitar": false, "categoria": "tempo", "origem": "mantenedor"}
+{"id": "aco-001", "a": "Como ativar a renovação automática?", "b": "Como desativar a renovação automática?", "reaproveitar": false, "categoria": "acao_oposta", "origem": "mantenedor"}
+{"id": "aco-005", "a": "Qual é o produto mais barato da loja?", "b": "Qual é o produto mais caro da loja?", "reaproveitar": false, "categoria": "acao_oposta", "origem": "mantenedor"}
+{"id": "aco-006", "a": "Qual o valor mínimo para parcelar?", "b": "Qual o valor máximo para parcelar?", "reaproveitar": false, "categoria": "acao_oposta", "origem": "mantenedor"}
+{"id": "aco-007", "a": "Como abrir uma reclamação sobre o pedido?", "b": "Como encerrar uma reclamação sobre o pedido?", "reaproveitar": false, "categoria": "acao_oposta", "origem": "mantenedor"}
+{"id": "aco-008", "a": "Como aceitar a proposta de reembolso?", "b": "Como recusar a proposta de reembolso?", "reaproveitar": false, "categoria": "acao_oposta", "origem": "mantenedor"}
+{"id": "aco-009", "a": "Como aumentar o limite de compras?", "b": "Como diminuir o limite de compras?", "reaproveitar": false, "categoria": "acao_oposta", "origem": "mantenedor"}
+{"id": "aco-010", "a": "Quais as vantagens do plano anual?", "b": "Quais as desvantagens do plano anual?", "reaproveitar": false, "categoria": "acao_oposta", "origem": "mantenedor"}
+{"id": "num-002", "a": "Dá para parcelar em 3 vezes sem juros?", "b": "Dá para parcelar em 12 vezes sem juros?", "reaproveitar": false, "categoria": "numero_data", "origem": "mantenedor"}
+{"id": "num-005", "a": "A garantia de 1 ano cobre a tela?", "b": "A garantia de 2 anos cobre a tela?", "reaproveitar": false, "categoria": "numero_data", "origem": "mantenedor"}
+{"id": "num-006", "a": "Posso devolver em sete dias?", "b": "Posso devolver em trinta dias?", "reaproveitar": false, "categoria": "numero_data", "origem": "mantenedor"}
+{"id": "num-007", "a": "Vocês entregam no dia 10 de janeiro?", "b": "Vocês entregam no dia 10 de fevereiro?", "reaproveitar": false, "categoria": "numero_data", "origem": "mantenedor"}
+{"id": "num-008", "a": "O prazo é de 5 dias?", "b": "O prazo é de 5 semanas?", "reaproveitar": false, "categoria": "numero_data", "origem": "mantenedor"}
+{"id": "num-009", "a": "Tem a geladeira de 110V?", "b": "Tem a geladeira de 220V?", "reaproveitar": false, "categoria": "numero_data", "origem": "mantenedor"}
+{"id": "num-010", "a": "Quero duas unidades da camiseta preta", "b": "Quero três unidades da camiseta preta", "reaproveitar": false, "categoria": "numero_data", "origem": "mantenedor"}
+{"id": "tro-001", "a": "Qual o prazo de entrega para São Paulo?", "b": "Qual o prazo de entrega para Salvador?", "reaproveitar": false, "categoria": "troca_termo", "origem": "mantenedor"}
+{"id": "tro-002", "a": "Como pagar o pedido com Pix?", "b": "Como pagar o pedido com boleto?", "reaproveitar": false, "categoria": "troca_termo", "origem": "mantenedor"}
+{"id": "tro-003", "a": "Qual o prazo para trocar um tênis?", "b": "Qual o prazo para devolver um tênis?", "reaproveitar": false, "categoria": "troca_termo", "origem": "mantenedor"}
+{"id": "tro-004", "a": "Tem o iPhone 15 na cor preta?", "b": "Tem o iPhone 15 na cor azul?", "reaproveitar": false, "categoria": "troca_termo", "origem": "mantenedor"}
+{"id": "tro-006", "a": "Como alterar o e-mail da minha conta?", "b": "Como alterar o telefone da minha conta?", "reaproveitar": false, "categoria": "troca_termo", "origem": "mantenedor"}
+{"id": "tro-007", "a": "Vocês vendem peças para Honda?", "b": "Vocês vendem peças para Yamaha?", "reaproveitar": false, "categoria": "troca_termo", "origem": "mantenedor"}
+{"id": "tro-010", "a": "Como falar com o vendedor do produto?", "b": "Como falar com o fabricante do produto?", "reaproveitar": false, "categoria": "troca_termo", "origem": "mantenedor"}
+{"id": "par-001", "a": "Como cancelo meu pedido?", "b": "Como faço para cancelar meu pedido?", "reaproveitar": true, "categoria": "parafrase", "origem": "mantenedor"}
+{"id": "par-002", "a": "Qual o prazo de entrega?", "b": "Quanto tempo demora a entrega?", "reaproveitar": true, "categoria": "parafrase", "origem": "mantenedor"}
+{"id": "par-003", "a": "Como rastrear minha encomenda?", "b": "Como acompanho a entrega do meu pedido?", "reaproveitar": true, "categoria": "parafrase", "origem": "mantenedor"}
+{"id": "par-004", "a": "Vocês aceitam Pix?", "b": "Dá para pagar com Pix?", "reaproveitar": true, "categoria": "parafrase", "origem": "mantenedor"}
+{"id": "par-005", "a": "Esqueci minha senha, o que faço?", "b": "Como recupero minha senha?", "reaproveitar": true, "categoria": "parafrase", "origem": "mantenedor"}
+{"id": "par-006", "a": "Posso trocar o tamanho da camiseta?", "b": "É possível trocar a camiseta por outro tamanho?", "reaproveitar": true, "categoria": "parafrase", "origem": "mantenedor"}
+{"id": "par-008", "a": "Qual o valor do frete?", "b": "Quanto custa o frete?", "reaproveitar": true, "categoria": "parafrase", "origem": "mantenedor"}
+{"id": "par-009", "a": "Meu produto chegou quebrado, e agora?", "b": "O que fazer se o produto chegou com defeito?", "reaproveitar": true, "categoria": "parafrase", "origem": "mantenedor"}
+{"id": "par-010", "a": "Como altero meu endereço de entrega?", "b": "Quero mudar o endereço de entrega", "reaproveitar": true, "categoria": "parafrase", "origem": "mantenedor"}
+{"id": "par-014", "a": "Como falo com um atendente?", "b": "Quero falar com um atendente", "reaproveitar": true, "categoria": "parafrase", "origem": "mantenedor"}
+{"id": "par-015", "a": "O frete é grátis acima de R$ 200?", "b": "Compras acima de R$ 200 têm frete grátis?", "reaproveitar": true, "categoria": "parafrase", "origem": "mantenedor"}
+{"id": "par-016", "a": "Posso devolver um produto em 7 dias?", "b": "Tenho 7 dias para devolver um produto?", "reaproveitar": true, "categoria": "parafrase", "origem": "mantenedor"}
+{"id": "par-017", "a": "Como usar um cupom de desconto?", "b": "Onde coloco o cupom de desconto?", "reaproveitar": true, "categoria": "parafrase", "origem": "mantenedor"}
+{"id": "par-019", "a": "Como excluir minha conta?", "b": "Quero apagar minha conta", "reaproveitar": true, "categoria": "parafrase", "origem": "mantenedor"}
+{"id": "par-020", "a": "Vocês entregam no sábado?", "b": "Tem entrega aos sábados?", "reaproveitar": true, "categoria": "parafrase", "origem": "mantenedor"}
+{"id": "par-021", "a": "Quais são as formas de pagamento?", "b": "Quais formas de pagamento vocês aceitam?", "reaproveitar": true, "categoria": "parafrase", "origem": "mantenedor"}
+{"id": "par-022", "a": "Como peço a nota fiscal?", "b": "Como faço para pedir a nota fiscal?", "reaproveitar": true, "categoria": "parafrase", "origem": "mantenedor"}
+{"id": "par-023", "a": "Posso parcelar a compra no cartão?", "b": "Dá para dividir a compra no cartão?", "reaproveitar": true, "categoria": "parafrase", "origem": "mantenedor"}
+{"id": "par-025", "a": "Como desativar a renovação automática?", "b": "Como faço para desligar a renovação automática?", "reaproveitar": true, "categoria": "parafrase", "origem": "mantenedor"}
+{"id": "par-026", "a": "Qual o horário de atendimento?", "b": "Vocês atendem em que horário?", "reaproveitar": true, "categoria": "parafrase", "origem": "mantenedor"}
+{"id": "par-028", "a": "Como remover um cartão da conta?", "b": "Como tiro um cartão da minha conta?", "reaproveitar": true, "categoria": "parafrase", "origem": "mantenedor"}
+{"id": "par-029", "a": "É seguro comprar no site?", "b": "O site é seguro para comprar?", "reaproveitar": true, "categoria": "parafrase", "origem": "mantenedor"}
+{"id": "par-031", "a": "Como alterar o e-mail da minha conta?", "b": "Como mudo o e-mail da minha conta?", "reaproveitar": true, "categoria": "parafrase", "origem": "mantenedor"}
+{"id": "par-032", "a": "Quanto tempo dura a garantia?", "b": "Qual o período de garantia?", "reaproveitar": true, "categoria": "parafrase", "origem": "mantenedor"}
+{"id": "par-036", "a": "Como sei se meu pedido foi aprovado?", "b": "Onde vejo se o pedido foi aprovado?", "reaproveitar": true, "categoria": "parafrase", "origem": "mantenedor"}
+{"id": "par-037", "a": "Paguei duas vezes, como resolvo?", "b": "Fui cobrado duas vezes, o que faço?", "reaproveitar": true, "categoria": "parafrase", "origem": "mantenedor"}
+{"id": "par-038", "a": "Tem desconto para pagamento à vista?", "b": "Pagando à vista tem desconto?", "reaproveitar": true, "categoria": "parafrase", "origem": "mantenedor"}
+{"id": "par-039", "a": "Como trocar um presente sem nota fiscal?", "b": "Dá para trocar um presente sem a nota fiscal?", "reaproveitar": true, "categoria": "parafrase", "origem": "mantenedor"}

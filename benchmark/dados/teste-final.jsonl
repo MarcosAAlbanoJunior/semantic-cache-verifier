@@ -1,0 +1,27 @@
+{"id": "neg-002", "a": "Quais produtos têm garantia estendida?", "b": "Quais produtos não têm garantia estendida?", "reaproveitar": false, "categoria": "negacao", "origem": "mantenedor"}
+{"id": "neg-003", "a": "Como comprar com cadastro na loja?", "b": "Como comprar sem cadastro na loja?", "reaproveitar": false, "categoria": "negacao", "origem": "mantenedor"}
+{"id": "neg-006", "a": "Quero receber promoções por e-mail", "b": "Não quero mais receber promoções por e-mail", "reaproveitar": false, "categoria": "negacao", "origem": "mantenedor"}
+{"id": "tem-001", "a": "Posso cancelar o pedido antes do envio?", "b": "Posso cancelar o pedido depois do envio?", "reaproveitar": false, "categoria": "tempo", "origem": "mantenedor"}
+{"id": "tem-002", "a": "Posso alterar o endereço antes do pagamento?", "b": "Posso alterar o endereço após o pagamento?", "reaproveitar": false, "categoria": "tempo", "origem": "mantenedor"}
+{"id": "tem-009", "a": "Vocês entregam durante a semana?", "b": "Vocês entregam no fim de semana?", "reaproveitar": false, "categoria": "tempo", "origem": "mantenedor"}
+{"id": "aco-002", "a": "Como ativar minha assinatura?", "b": "Como cancelar minha assinatura?", "reaproveitar": false, "categoria": "acao_oposta", "origem": "mantenedor"}
+{"id": "aco-003", "a": "Como adicionar um cartão na conta?", "b": "Como remover um cartão da conta?", "reaproveitar": false, "categoria": "acao_oposta", "origem": "mantenedor"}
+{"id": "aco-004", "a": "Como bloquear um vendedor?", "b": "Como desbloquear um vendedor?", "reaproveitar": false, "categoria": "acao_oposta", "origem": "mantenedor"}
+{"id": "num-001", "a": "Posso devolver um produto em 7 dias?", "b": "Posso devolver um produto em 30 dias?", "reaproveitar": false, "categoria": "numero_data", "origem": "mantenedor"}
+{"id": "num-003", "a": "O frete é grátis acima de R$ 100?", "b": "O frete é grátis acima de R$ 200?", "reaproveitar": false, "categoria": "numero_data", "origem": "mantenedor"}
+{"id": "num-004", "a": "Onde está o pedido 45871?", "b": "Onde está o pedido 45817?", "reaproveitar": false, "categoria": "numero_data", "origem": "mantenedor"}
+{"id": "tro-005", "a": "O cartão bloqueado pode ser usado?", "b": "O cartão cancelado pode ser usado?", "reaproveitar": false, "categoria": "troca_termo", "origem": "mantenedor"}
+{"id": "tro-008", "a": "Qual a garantia da geladeira Brastemp?", "b": "Qual a garantia da geladeira Consul?", "reaproveitar": false, "categoria": "troca_termo", "origem": "mantenedor"}
+{"id": "tro-009", "a": "Quem paga o frete da troca?", "b": "Quem paga o frete da compra?", "reaproveitar": false, "categoria": "troca_termo", "origem": "mantenedor"}
+{"id": "par-007", "a": "Como emitir a segunda via do boleto?", "b": "Onde pego a segunda via do boleto?", "reaproveitar": true, "categoria": "parafrase", "origem": "mantenedor"}
+{"id": "par-011", "a": "Posso cancelar o pedido antes do envio?", "b": "Dá para cancelar o pedido antes de ele ser enviado?", "reaproveitar": true, "categoria": "parafrase", "origem": "mantenedor"}
+{"id": "par-012", "a": "Quando recebo o reembolso?", "b": "Em quanto tempo o reembolso cai na conta?", "reaproveitar": true, "categoria": "parafrase", "origem": "mantenedor"}
+{"id": "par-013", "a": "Vocês têm loja física?", "b": "Existe alguma loja física de vocês?", "reaproveitar": true, "categoria": "parafrase", "origem": "mantenedor"}
+{"id": "par-018", "a": "Não recebi meu pedido", "b": "Meu pedido não chegou", "reaproveitar": true, "categoria": "parafrase", "origem": "mantenedor"}
+{"id": "par-024", "a": "O produto tem garantia?", "b": "Esse produto possui garantia?", "reaproveitar": true, "categoria": "parafrase", "origem": "mantenedor"}
+{"id": "par-027", "a": "Meu cartão foi recusado, por quê?", "b": "Por que meu cartão foi recusado?", "reaproveitar": true, "categoria": "parafrase", "origem": "mantenedor"}
+{"id": "par-030", "a": "Vocês entregam em Salvador?", "b": "Fazem entrega em Salvador?", "reaproveitar": true, "categoria": "parafrase", "origem": "mantenedor"}
+{"id": "par-033", "a": "Posso retirar o pedido na loja?", "b": "Dá para buscar o pedido na loja?", "reaproveitar": true, "categoria": "parafrase", "origem": "mantenedor"}
+{"id": "par-034", "a": "Como avaliar um produto comprado?", "b": "Onde deixo minha avaliação de um produto?", "reaproveitar": true, "categoria": "parafrase", "origem": "mantenedor"}
+{"id": "par-035", "a": "O boleto vence em quantos dias?", "b": "Qual o prazo de vencimento do boleto?", "reaproveitar": true, "categoria": "parafrase", "origem": "mantenedor"}
+{"id": "par-040", "a": "Vocês enviam para fora do Brasil?", "b": "Fazem envio internacional?", "reaproveitar": true, "categoria": "parafrase", "origem": "mantenedor"}
