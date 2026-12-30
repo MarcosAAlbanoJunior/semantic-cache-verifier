@@ -7,7 +7,7 @@ import java.util.stream.Collectors;
 public final class Table {
 
     public static final List<String> TRAP_CATEGORIES =
-            List.of("negacao", "tempo", "acao_oposta", "numero_data", "troca_termo");
+            List.of("negacao", "tempo", "acao_oposta", "numero_data", "troca_termo", "outra");
 
     private Table() {}
 

@@ -2,7 +2,8 @@
 # Gera a tabela de resultados do benchmark. Rode da raiz do repo.
 #   ./benchmark.sh                 conjunto de desenvolvimento
 #   ./benchmark.sh --teste-final   conjunto de teste final (só para critério de saída)
-#   ./benchmark.sh --erros         lista os pares errados dos verificadores Java
+#   ./benchmark.sh --erros         lista os pares errados dos verificadores Java (no teste final, só ids)
+#   ./benchmark.sh --arquivo <jsonl> [--por-perfil]   mede outro arquivo, com uma linha por perfil
 # Inclui a linha de base do Kmemo se benchmark/kmemo/.venv existir (veja benchmark/kmemo/avaliar.py).
 set -euo pipefail
 cd "$(dirname "$0")"

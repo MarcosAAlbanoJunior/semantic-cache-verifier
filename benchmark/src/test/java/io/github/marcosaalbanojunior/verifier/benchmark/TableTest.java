@@ -19,6 +19,6 @@ class TableTest {
         String row = Table.row("sempre-aprova", score);
 
         assertThat(Table.header()).startsWith("| Verificador | Falsas aprovações | Paráfrases mantidas | negacao | tempo |");
-        assertThat(row).isEqualTo("| sempre-aprova | 2/2 | 1/1 | 1/1 | 1/1 | 0/0 | 0/0 | 0/0 |");
+        assertThat(row).isEqualTo("| sempre-aprova | 2/2 | 1/1 | 1/1 | 1/1 | 0/0 | 0/0 | 0/0 | 0/0 |");
     }
 }

@@ -38,7 +38,8 @@ public final class PairsFile {
                     node.required("b").asString(),
                     node.required("reaproveitar").asBoolean(),
                     node.required("categoria").asString(),
-                    node.required("origem").asString()));
+                    node.required("origem").asString(),
+                    node.has("perfil") ? node.get("perfil").asString() : ""));
         });
         return pairs;
     }
