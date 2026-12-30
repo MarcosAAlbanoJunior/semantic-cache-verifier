@@ -8,10 +8,10 @@ As etapas avançam por critério de saída, não por data. As decisões e seus m
 
 ## 1. Benchmark
 
-- [ ] Ampliar os 90 pares iniciais para cerca de 400, no domínio de suporte de e-commerce
+- [x] Ampliar os 90 pares iniciais para cerca de 400, no domínio de suporte de e-commerce
 - [ ] Incluir pares escritos por outras pessoas, sempre com situações fictícias
-- [ ] Separar 30% dos pares como teste final, sem consultá-los durante o desenvolvimento
-- [ ] Registrar a linha de base com o Kmemo
+- [x] Separar 30% dos pares como teste final, sem consultá-los durante o desenvolvimento
+- [x] Registrar a linha de base com o Kmemo ([resultados](docs/resultados.md))
 
 **Critério de saída:** um comando gera a tabela de resultados.
 
