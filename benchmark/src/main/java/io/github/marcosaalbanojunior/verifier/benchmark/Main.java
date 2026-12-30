@@ -54,7 +54,8 @@ public final class Main {
                 Score score = Score.of(verifier, pairs);
                 System.out.println("## " + name);
                 score.falseApprovalPairs().forEach(p -> System.out.println("falsa aprovação " + describe(p, sealed)));
-                score.lostParaphrasePairs().forEach(p -> System.out.println("paráfrase perdida " + describe(p, sealed)));
+                score.lostParaphrasePairs().forEach(p -> System.out.println("paráfrase perdida " + describe(p, sealed)
+                        + (sealed ? "" : rejection(verifier, p))));
             } else if (options.contains("--por-perfil")) {
                 new TreeMap<>(pairs.stream().collect(Collectors.groupingBy(Pair::profile))).forEach((profile, group) ->
                         System.out.println(Table.row(name + " · " + (profile.isEmpty() ? "sem perfil" : profile),
@@ -63,6 +64,15 @@ public final class Main {
                 System.out.println(Table.row(name, Score.of(verifier, pairs)));
             }
         });
+    }
+
+    /** A regra que rejeitou a paráfrase, no primeiro sentido em que rejeitou. */
+    private static String rejection(Verifier verifier, Pair pair) {
+        Verdict verdict = verifier.verify(pair.a(), pair.b());
+        if (verdict.approved()) {
+            verdict = verifier.verify(pair.b(), pair.a());
+        }
+        return verdict.approved() ? "" : " [" + verdict.rule() + ": " + verdict.reason() + "]";
     }
 
     /** Num conjunto lacrado, só o id: ler os pares errados viraria ajuste. */
