@@ -17,9 +17,9 @@ As etapas avançam por critério de saída, não por data. As decisões e seus m
 
 ## 2. Regras em Java 25
 
-- [ ] Núcleo sem dependência de Spring
-- [ ] Resultado com motivo: aprovada ou rejeitada, e por qual regra
-- [ ] Regras de negação, tempo, ação oposta e números
+- [x] Núcleo sem dependência de Spring
+- [x] Resultado com motivo: aprovada ou rejeitada, e por qual regra
+- [x] Regras de negação, tempo, ação oposta e números, e também de troca de termo ([resultados](docs/resultados.md))
 
 **Critério de saída:** empatar ou superar o Kmemo com vocabulário português no conjunto de teste final.
 

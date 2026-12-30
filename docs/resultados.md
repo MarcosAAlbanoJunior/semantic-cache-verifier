@@ -27,7 +27,33 @@ A porta Python do Kmemo dá os mesmos veredictos da biblioteca Kotlin. O vocabul
 
 Empatar ou superar a melhor configuração do Kmemo com vocabulário português no teste final: **no máximo 13/65 falsas aprovações e pelo menos 49/54 paráfrases mantidas**. Pelo ADR-0002, falsas aprovações pesam mais: se só uma das duas metas for batida, tem que ser essa.
 
+## Etapa 2: regras em Java
+
+`RuleBasedVerifier.portuguese()`, com as regras de negação, tempo, ação oposta, números e troca de termo, nessa ordem. A primeira que recusa decide, e o `Verdict` traz o nome da regra e o motivo.
+
+### Teste final, rodado uma vez ao fim da etapa
+
+| Verificador | Falsas aprovações | Paráfrases mantidas | negacao | tempo | acao_oposta | numero_data | troca_termo |
+|---|---|---|---|---|---|---|---|
+| regras | 2/65 | 50/54 | 1/13 | 0/13 | 0/13 | 0/13 | 1/13 |
+| kmemo 2.5.0 vocabulário pt + short-questions | 13/65 | 49/54 | 1/13 | 4/13 | 6/13 | 0/13 | 2/13 |
+
+A meta foi batida nos dois números. Os erros do teste final não foram lidos, para não virarem ajuste: são `tro-005` e `neg-031` (falsas aprovações) e `par-040`, `par-089`, `par-106` e `par-139` (paráfrases perdidas).
+
+### Desenvolvimento
+
+| Verificador | Falsas aprovações | Paráfrases mantidas | negacao | tempo | acao_oposta | numero_data | troca_termo |
+|---|---|---|---|---|---|---|---|
+| regras | 0/157 | 120/125 | 0/31 | 0/31 | 0/32 | 0/31 | 0/32 |
+
+O 0/157 mostra que as listas foram ajustadas a este conjunto. Ele não serve como estimativa.
+
+### O que ficou fora da lista do roadmap
+
+A etapa 2 listava negação, tempo, ação oposta e números. Sem uma regra para `troca_termo` (Pix e boleto, celular e fone), essa categoria ficava em 32/32 no desenvolvimento e a meta não fechava. Por isso entrou a regra de troca de termo, com nomes próprios e classes de termos de e-commerce. Ela é a regra mais presa ao domínio e a que mais vai precisar de manutenção.
+
 ## Limites destes números
 
-- 311 dos 401 pares foram escritos por um assistente de IA, que depois escreveu as regras. Pares de outras pessoas (`origem: contribuicao`) ainda faltam e são o teste mais honesto.
+- 311 dos 401 pares, incluindo os do teste final, foram escritos por um assistente de IA, que depois escreveu as regras e os vocabulários. O teste final não foi consultado durante o ajuste, mas tem o mesmo estilo e os mesmos termos do desenvolvimento, então a vantagem sobre o Kmemo está superestimada. O vocabulário do Kmemo, por outro lado, não foi ajustado a estes pares.
+- Pares de outras pessoas (`origem: contribuicao`) ainda faltam e são o teste mais honesto. Quando chegarem, a tabela deve ser separada por origem.
 - Todos os pares são do mesmo domínio e do mesmo estilo de escrita.
