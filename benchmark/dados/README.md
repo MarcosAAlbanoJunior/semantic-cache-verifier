@@ -18,7 +18,10 @@ Uma linha JSON por par:
 - `id`: prefixo da categoria e número sequencial. Nunca reaproveite um id.
 - `reaproveitar`: `true` só quando a mesma resposta serve para as duas perguntas.
 - `categoria`: `negacao`, `tempo`, `acao_oposta`, `numero_data`, `troca_termo` (armadilhas, `reaproveitar: false`) ou `parafrase` (`reaproveitar: true`).
-- `origem`: `mantenedor` ou `contribuicao`, para medir o viés de quem escreveu os pares e as regras.
+- `origem`: quem escreveu o par, para medir o viés de quem escreve pares e regras.
+  - `mantenedor`: os 90 pares iniciais.
+  - `ia`: escritos por um assistente de IA a pedido do mantenedor, antes de qualquer regra existir. O mesmo assistente escreveu as primeiras regras, então trate esses pares como parte do mesmo viés.
+  - `contribuicao`: escritos por outras pessoas. Ainda não há nenhum.
 
 ## Como o benchmark conta
 

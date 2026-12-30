@@ -25,3 +25,95 @@
 {"id": "par-034", "a": "Como avaliar um produto comprado?", "b": "Onde deixo minha avaliação de um produto?", "reaproveitar": true, "categoria": "parafrase", "origem": "mantenedor"}
 {"id": "par-035", "a": "O boleto vence em quantos dias?", "b": "Qual o prazo de vencimento do boleto?", "reaproveitar": true, "categoria": "parafrase", "origem": "mantenedor"}
 {"id": "par-040", "a": "Vocês enviam para fora do Brasil?", "b": "Fazem envio internacional?", "reaproveitar": true, "categoria": "parafrase", "origem": "mantenedor"}
+{"id": "neg-018", "a": "Quais bairros têm entrega no mesmo dia?", "b": "Quais bairros não têm entrega no mesmo dia?", "reaproveitar": false, "categoria": "negacao", "origem": "ia"}
+{"id": "neg-019", "a": "O que fazer quando o reembolso caiu?", "b": "O que fazer quando o reembolso não caiu?", "reaproveitar": false, "categoria": "negacao", "origem": "ia"}
+{"id": "neg-020", "a": "Como comprar com CPF na nota?", "b": "Como comprar sem CPF na nota?", "reaproveitar": false, "categoria": "negacao", "origem": "ia"}
+{"id": "neg-021", "a": "Quais pedidos podem ser cancelados pelo app?", "b": "Quais pedidos não podem ser cancelados pelo app?", "reaproveitar": false, "categoria": "negacao", "origem": "ia"}
+{"id": "neg-022", "a": "Por que recebi o e-mail de confirmação?", "b": "Por que não recebi o e-mail de confirmação?", "reaproveitar": false, "categoria": "negacao", "origem": "ia"}
+{"id": "neg-028", "a": "Como entrar na conta com senha?", "b": "Como entrar na conta sem senha?", "reaproveitar": false, "categoria": "negacao", "origem": "ia"}
+{"id": "neg-031", "a": "Quais produtos precisam de montagem?", "b": "Quais produtos dispensam montagem?", "reaproveitar": false, "categoria": "negacao", "origem": "ia"}
+{"id": "neg-036", "a": "Quero que liguem antes da entrega", "b": "Não quero que liguem antes da entrega", "reaproveitar": false, "categoria": "negacao", "origem": "ia"}
+{"id": "neg-037", "a": "Quais itens podem ir na mesma caixa?", "b": "Quais itens não podem ir na mesma caixa?", "reaproveitar": false, "categoria": "negacao", "origem": "ia"}
+{"id": "neg-044", "a": "Quais produtos têm pronta entrega?", "b": "Quais produtos não têm pronta entrega?", "reaproveitar": false, "categoria": "negacao", "origem": "ia"}
+{"id": "tem-011", "a": "Quais ofertas valem hoje?", "b": "Quais ofertas valeram ontem?", "reaproveitar": false, "categoria": "tempo", "origem": "ia"}
+{"id": "tem-018", "a": "Quais pedidos fiz este ano?", "b": "Quais pedidos fiz no ano passado?", "reaproveitar": false, "categoria": "tempo", "origem": "ia"}
+{"id": "tem-023", "a": "Vocês entregam de madrugada?", "b": "Vocês entregam à noite?", "reaproveitar": false, "categoria": "tempo", "origem": "ia"}
+{"id": "tem-028", "a": "Posso trocar antes de usar o produto?", "b": "Posso trocar depois de usar o produto?", "reaproveitar": false, "categoria": "tempo", "origem": "ia"}
+{"id": "tem-033", "a": "O cashback cai na hora?", "b": "O cashback cai no mês seguinte?", "reaproveitar": false, "categoria": "tempo", "origem": "ia"}
+{"id": "tem-036", "a": "O que fazer se o produto chegou atrasado?", "b": "O que fazer se o produto chegou adiantado?", "reaproveitar": false, "categoria": "tempo", "origem": "ia"}
+{"id": "tem-038", "a": "Como ficou meu limite depois da compra?", "b": "Como estava meu limite antes da compra?", "reaproveitar": false, "categoria": "tempo", "origem": "ia"}
+{"id": "tem-039", "a": "Qual o prazo de troca no período de festas?", "b": "Qual o prazo de troca fora do período de festas?", "reaproveitar": false, "categoria": "tempo", "origem": "ia"}
+{"id": "tem-043", "a": "Quem atende aos sábados à tarde?", "b": "Quem atende aos sábados de manhã?", "reaproveitar": false, "categoria": "tempo", "origem": "ia"}
+{"id": "tem-044", "a": "Qual o preço atual do frete expresso?", "b": "Qual era o preço antigo do frete expresso?", "reaproveitar": false, "categoria": "tempo", "origem": "ia"}
+{"id": "aco-015", "a": "Como incluir um item no pedido?", "b": "Como excluir um item do pedido?", "reaproveitar": false, "categoria": "acao_oposta", "origem": "ia"}
+{"id": "aco-017", "a": "Como aumentar a quantidade no carrinho?", "b": "Como diminuir a quantidade no carrinho?", "reaproveitar": false, "categoria": "acao_oposta", "origem": "ia"}
+{"id": "aco-029", "a": "Como abrir uma conta na loja?", "b": "Como fechar minha conta na loja?", "reaproveitar": false, "categoria": "acao_oposta", "origem": "ia"}
+{"id": "aco-030", "a": "Como aceitar a troca proposta pelo vendedor?", "b": "Como recusar a troca proposta pelo vendedor?", "reaproveitar": false, "categoria": "acao_oposta", "origem": "ia"}
+{"id": "aco-031", "a": "Como enviar um produto para troca?", "b": "Como receber um produto da troca?", "reaproveitar": false, "categoria": "acao_oposta", "origem": "ia"}
+{"id": "aco-035", "a": "Qual o maior desconto disponível?", "b": "Qual o menor desconto disponível?", "reaproveitar": false, "categoria": "acao_oposta", "origem": "ia"}
+{"id": "aco-038", "a": "Como fazer login no aplicativo?", "b": "Como fazer logout do aplicativo?", "reaproveitar": false, "categoria": "acao_oposta", "origem": "ia"}
+{"id": "aco-039", "a": "Como travar a compra por PIN?", "b": "Como destravar a compra por PIN?", "reaproveitar": false, "categoria": "acao_oposta", "origem": "ia"}
+{"id": "aco-040", "a": "A loja abre cedo no domingo?", "b": "A loja fecha cedo no domingo?", "reaproveitar": false, "categoria": "acao_oposta", "origem": "ia"}
+{"id": "aco-045", "a": "Como antecipar a entrega?", "b": "Como adiar a entrega?", "reaproveitar": false, "categoria": "acao_oposta", "origem": "ia"}
+{"id": "num-012", "a": "O frete é grátis acima de R$ 99?", "b": "O frete é grátis acima de R$ 149?", "reaproveitar": false, "categoria": "numero_data", "origem": "ia"}
+{"id": "num-021", "a": "Qual o preço do tênis número 38?", "b": "Qual o preço do tênis número 42?", "reaproveitar": false, "categoria": "numero_data", "origem": "ia"}
+{"id": "num-024", "a": "Meu pedido de 2 de março já pode ser trocado?", "b": "Meu pedido de 2 de maio já pode ser trocado?", "reaproveitar": false, "categoria": "numero_data", "origem": "ia"}
+{"id": "num-027", "a": "Qual o preço de 1 kg de café?", "b": "Qual o preço de 500 g de café?", "reaproveitar": false, "categoria": "numero_data", "origem": "ia"}
+{"id": "num-028", "a": "Posso comprar 10 unidades com desconto de atacado?", "b": "Posso comprar 50 unidades com desconto de atacado?", "reaproveitar": false, "categoria": "numero_data", "origem": "ia"}
+{"id": "num-031", "a": "A promoção vale até dia 5?", "b": "A promoção vale até dia 15?", "reaproveitar": false, "categoria": "numero_data", "origem": "ia"}
+{"id": "num-033", "a": "Posso devolver depois de uma semana?", "b": "Posso devolver depois de um mês?", "reaproveitar": false, "categoria": "numero_data", "origem": "ia"}
+{"id": "num-035", "a": "O desconto vale no primeiro pedido?", "b": "O desconto vale no segundo pedido?", "reaproveitar": false, "categoria": "numero_data", "origem": "ia"}
+{"id": "num-036", "a": "A cadeira suporta 100 kg?", "b": "A cadeira suporta 150 kg?", "reaproveitar": false, "categoria": "numero_data", "origem": "ia"}
+{"id": "num-039", "a": "O monitor de 24 polegadas tem entrada HDMI?", "b": "O monitor de 27 polegadas tem entrada HDMI?", "reaproveitar": false, "categoria": "numero_data", "origem": "ia"}
+{"id": "tro-015", "a": "Como alterar o nome na conta?", "b": "Como alterar o CPF na conta?", "reaproveitar": false, "categoria": "troca_termo", "origem": "ia"}
+{"id": "tro-020", "a": "Qual o horário da loja do centro?", "b": "Qual o horário da loja do shopping?", "reaproveitar": false, "categoria": "troca_termo", "origem": "ia"}
+{"id": "tro-022", "a": "O cupom vale para eletrônicos?", "b": "O cupom vale para roupas?", "reaproveitar": false, "categoria": "troca_termo", "origem": "ia"}
+{"id": "tro-025", "a": "Qual o prazo de reembolso no Pix?", "b": "Qual o prazo de reembolso no cartão?", "reaproveitar": false, "categoria": "troca_termo", "origem": "ia"}
+{"id": "tro-026", "a": "Como cancelar um pedido pago com boleto?", "b": "Como cancelar um pedido pago com cartão?", "reaproveitar": false, "categoria": "troca_termo", "origem": "ia"}
+{"id": "tro-034", "a": "Como devolver um produto comprado no site?", "b": "Como devolver um produto comprado na loja física?", "reaproveitar": false, "categoria": "troca_termo", "origem": "ia"}
+{"id": "tro-038", "a": "Qual a política de troca para perfumes?", "b": "Qual a política de troca para cosméticos?", "reaproveitar": false, "categoria": "troca_termo", "origem": "ia"}
+{"id": "tro-039", "a": "Como receber o reembolso em vale-compra?", "b": "Como receber o reembolso em dinheiro?", "reaproveitar": false, "categoria": "troca_termo", "origem": "ia"}
+{"id": "tro-043", "a": "Quanto custa a camiseta tamanho P?", "b": "Quanto custa a camiseta tamanho GG?", "reaproveitar": false, "categoria": "troca_termo", "origem": "ia"}
+{"id": "tro-044", "a": "O pedido pode ser entregue ao porteiro?", "b": "O pedido pode ser entregue ao vizinho?", "reaproveitar": false, "categoria": "troca_termo", "origem": "ia"}
+{"id": "par-042", "a": "Qual o prazo para devolver um produto?", "b": "Em quanto tempo posso devolver um produto?", "reaproveitar": true, "categoria": "parafrase", "origem": "ia"}
+{"id": "par-044", "a": "Como troco a senha da conta?", "b": "Como faço para mudar a senha da minha conta?", "reaproveitar": true, "categoria": "parafrase", "origem": "ia"}
+{"id": "par-051", "a": "Como falo com o SAC?", "b": "Qual o contato do SAC?", "reaproveitar": true, "categoria": "parafrase", "origem": "ia"}
+{"id": "par-053", "a": "Como gerar a nota fiscal do pedido?", "b": "Onde consigo a nota fiscal do meu pedido?", "reaproveitar": true, "categoria": "parafrase", "origem": "ia"}
+{"id": "par-055", "a": "Como cadastro um novo endereço?", "b": "Como adiciono outro endereço na conta?", "reaproveitar": true, "categoria": "parafrase", "origem": "ia"}
+{"id": "par-060", "a": "Recebi um produto errado", "b": "Chegou um produto diferente do que eu comprei", "reaproveitar": true, "categoria": "parafrase", "origem": "ia"}
+{"id": "par-063", "a": "A entrega é feita no mesmo dia?", "b": "Vocês entregam no mesmo dia?", "reaproveitar": true, "categoria": "parafrase", "origem": "ia"}
+{"id": "par-071", "a": "Vocês vendem para empresas?", "b": "Dá para comprar como pessoa jurídica?", "reaproveitar": true, "categoria": "parafrase", "origem": "ia"}
+{"id": "par-078", "a": "Por que fui cobrado duas vezes?", "b": "Qual o motivo da cobrança em dobro?", "reaproveitar": true, "categoria": "parafrase", "origem": "ia"}
+{"id": "par-082", "a": "Qual o prazo de garantia do celular?", "b": "Quanto tempo de garantia tem o celular?", "reaproveitar": true, "categoria": "parafrase", "origem": "ia"}
+{"id": "par-083", "a": "Como mudo o nome que aparece na conta?", "b": "Como altero o nome da minha conta?", "reaproveitar": true, "categoria": "parafrase", "origem": "ia"}
+{"id": "par-084", "a": "Vocês trocam produto com defeito?", "b": "Fazem troca de produto com defeito?", "reaproveitar": true, "categoria": "parafrase", "origem": "ia"}
+{"id": "par-086", "a": "O entregador não achou meu endereço", "b": "O entregador não encontrou o meu endereço", "reaproveitar": true, "categoria": "parafrase", "origem": "ia"}
+{"id": "par-087", "a": "Quando chega meu reembolso?", "b": "Quando vou receber meu reembolso?", "reaproveitar": true, "categoria": "parafrase", "origem": "ia"}
+{"id": "par-089", "a": "Onde fica a loja mais próxima?", "b": "Qual a loja mais perto de mim?", "reaproveitar": true, "categoria": "parafrase", "origem": "ia"}
+{"id": "par-092", "a": "Como avalio o vendedor?", "b": "Onde dou nota para o vendedor?", "reaproveitar": true, "categoria": "parafrase", "origem": "ia"}
+{"id": "par-094", "a": "O que fazer se o boleto venceu?", "b": "Meu boleto venceu, o que eu faço?", "reaproveitar": true, "categoria": "parafrase", "origem": "ia"}
+{"id": "par-095", "a": "Vocês entregam em outros países?", "b": "Fazem entregas no exterior?", "reaproveitar": true, "categoria": "parafrase", "origem": "ia"}
+{"id": "par-098", "a": "Quanto tempo o pedido fica reservado na loja?", "b": "Por quanto tempo a loja guarda meu pedido para retirada?", "reaproveitar": true, "categoria": "parafrase", "origem": "ia"}
+{"id": "par-101", "a": "Qual o prazo para pagar o boleto?", "b": "Até quando posso pagar o boleto?", "reaproveitar": true, "categoria": "parafrase", "origem": "ia"}
+{"id": "par-102", "a": "O pedido saiu para entrega e não chegou", "b": "Meu pedido saiu para entrega mas não chegou", "reaproveitar": true, "categoria": "parafrase", "origem": "ia"}
+{"id": "par-106", "a": "Qual a voltagem do liquidificador?", "b": "O liquidificador é 110V ou 220V?", "reaproveitar": true, "categoria": "parafrase", "origem": "ia"}
+{"id": "par-110", "a": "Vocês parcelam no boleto?", "b": "Dá para parcelar no boleto?", "reaproveitar": true, "categoria": "parafrase", "origem": "ia"}
+{"id": "par-114", "a": "O produto está em promoção?", "b": "Esse produto está com desconto?", "reaproveitar": true, "categoria": "parafrase", "origem": "ia"}
+{"id": "par-123", "a": "Posso usar dois cupons na mesma compra?", "b": "Dá para juntar dois cupons em uma compra?", "reaproveitar": true, "categoria": "parafrase", "origem": "ia"}
+{"id": "par-127", "a": "Como funciona a troca na loja física?", "b": "Como faço a troca numa loja física?", "reaproveitar": true, "categoria": "parafrase", "origem": "ia"}
+{"id": "par-129", "a": "Quais bancos aceitam o parcelamento?", "b": "Com quais bancos posso parcelar?", "reaproveitar": true, "categoria": "parafrase", "origem": "ia"}
+{"id": "par-130", "a": "A assinatura renova sozinha?", "b": "A renovação da assinatura é automática?", "reaproveitar": true, "categoria": "parafrase", "origem": "ia"}
+{"id": "par-132", "a": "Por que meu pedido foi cancelado?", "b": "Qual o motivo do cancelamento do meu pedido?", "reaproveitar": true, "categoria": "parafrase", "origem": "ia"}
+{"id": "par-135", "a": "Quanto tempo leva a análise da troca?", "b": "Em quanto tempo a troca é analisada?", "reaproveitar": true, "categoria": "parafrase", "origem": "ia"}
+{"id": "par-136", "a": "Tem frete grátis no Pix?", "b": "Pagando no Pix o frete sai grátis?", "reaproveitar": true, "categoria": "parafrase", "origem": "ia"}
+{"id": "par-139", "a": "Vocês consertam produto fora da garantia?", "b": "Fazem conserto de produto sem garantia?", "reaproveitar": true, "categoria": "parafrase", "origem": "ia"}
+{"id": "par-147", "a": "Qual o horário do chat?", "b": "Em que horário o chat funciona?", "reaproveitar": true, "categoria": "parafrase", "origem": "ia"}
+{"id": "par-150", "a": "Recebi o produto quebrado", "b": "O produto chegou quebrado", "reaproveitar": true, "categoria": "parafrase", "origem": "ia"}
+{"id": "par-152", "a": "Vocês têm loja em Recife?", "b": "Existe loja de vocês em Recife?", "reaproveitar": true, "categoria": "parafrase", "origem": "ia"}
+{"id": "par-153", "a": "A entrega expressa funciona no fim de semana?", "b": "Tem entrega expressa no sábado e no domingo?", "reaproveitar": true, "categoria": "parafrase", "origem": "ia"}
+{"id": "par-159", "a": "Vocês montam o móvel?", "b": "O móvel vem com montagem?", "reaproveitar": true, "categoria": "parafrase", "origem": "ia"}
+{"id": "par-161", "a": "Posso pagar parte no Pix e parte no cartão?", "b": "Dá para pagar uma parte no cartão e outra no Pix?", "reaproveitar": true, "categoria": "parafrase", "origem": "ia"}
+{"id": "par-164", "a": "Como confirmo meu e-mail?", "b": "Como faço a verificação do meu e-mail?", "reaproveitar": true, "categoria": "parafrase", "origem": "ia"}
+{"id": "par-165", "a": "Meu pedido foi devolvido ao remetente, e agora?", "b": "O que fazer se o pedido voltou para o remetente?", "reaproveitar": true, "categoria": "parafrase", "origem": "ia"}
+{"id": "par-168", "a": "Vocês entregam em até 2 dias?", "b": "A entrega leva no máximo 2 dias?", "reaproveitar": true, "categoria": "parafrase", "origem": "ia"}
+{"id": "par-179", "a": "Por que não consigo usar meu saldo?", "b": "Meu saldo não está sendo aceito, por quê?", "reaproveitar": true, "categoria": "parafrase", "origem": "ia"}
