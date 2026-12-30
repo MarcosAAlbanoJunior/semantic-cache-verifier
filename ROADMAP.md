@@ -19,7 +19,7 @@ As etapas avançam por critério de saída, não por data. As decisões e seus m
 
 - [x] Núcleo sem dependência de Spring
 - [x] Resultado com motivo: aprovada ou rejeitada, e por qual regra
-- [x] Regras de negação, tempo, ação oposta e números, e também de troca de termo ([resultados](docs/resultados.md))
+- [x] Regras de negação, tempo, ação oposta e números, e também de troca de termo, direção, condição acrescentada e troca pontual ([resultados](docs/resultados.md))
 
 **Critério de saída:** empatar ou superar o Kmemo com vocabulário português no conjunto de teste final.
 

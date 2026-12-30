@@ -69,7 +69,7 @@ Outros 8 agentes, também cegos, rotularam cada par de novo, com a ordem embaral
 
 O conjunto tem uma categoria nova, `outra`. Nela a resposta difere por escopo, por quem faz a ação, pelo caso específico contra o geral ou por uma condição extra.
 
-### Lacrado (1.203 pares: 645 armadilhas, 558 paráfrases), medido uma vez
+### Lacrado (1.203 pares: 645 armadilhas, 558 paráfrases), primeira medida, antes do ajuste
 
 | Verificador | Falsas aprovações | Paráfrases mantidas | negacao | tempo | acao_oposta | numero_data | troca_termo | outra |
 |---|---|---|---|---|---|---|---|---|
@@ -86,8 +86,48 @@ O conjunto tem uma categoria nova, `outra`. Nela a resposta difere por escopo, p
 - Os pontos fracos são `outra` (58/88), que nenhuma regra cobre, `troca_termo` (41/111), em que o Kmemo vai melhor (27), e `acao_oposta` (38/112). Pelo critério de saída da etapa 2, nenhum dos dois verificadores bate o outro nos dois números.
 - O desempenho muda por perfil. Moda informal e supermercado têm mais falsas aprovações (31/80 e 24/81), e assinaturas e telecom perde mais paráfrases (33/69).
 
+## Ajuste no desenvolvimento cego
+
+As regras foram ajustadas só com os 511 pares de desenvolvimento do conjunto cego, onde os erros podem ser lidos. Para não ajustar demais, esses pares foram divididos por hash do id em 353 de ajuste, cujos erros foram lidos, e 158 de validação, dos quais só se viam os números. Cada mudança só entrou se não piorasse a validação.
+
+O que mudou:
+
+- **Paráfrases perdidas:**
+  - A troca de termo deixou de tratar como nome próprio a palavra depois de ponto, "R$" e uma sigla que só aparece de um lado.
+  - O tempo passou a reconhecer "noturno", "vencido", "véspera", "até que horas" e "a partir das", e deixou de ver momento em "na hora da compra" e "até hoje".
+  - A negação passou a contar "n", "recusada", "negada" e "indevida", e a ignorar "se não for incômodo".
+  - O número passou a entender "mil", "dúzia", "gigas", semana em dias e datas como "05/03" e "5 de março".
+- **Armadilhas aprovadas:**
+  - A ação oposta juntou num par só acrescentar (incluir, colocar, cadastrar, contratar, juntar) e retirar (tirar, apagar, cancelar, separar).
+  - Três regras novas:
+    - **direção:** "do plano A para o B" contra "do B para o A".
+    - **condição acrescentada:** uma pergunta tem todas as palavras da outra e mais alguma que não é de ligação.
+    - **troca pontual:** as perguntas são iguais palavra por palavra, menos um trecho de até duas palavras depois das duas primeiras.
+
+| Regras | Falsas aprovações | Paráfrases mantidas |
+|---|---|---|
+| ajuste (353), antes | 53/174 | 124/179 |
+| ajuste (353), depois | 22/174 | 155/179 |
+| validação (158), antes | 26/97 | 38/61 |
+| validação (158), depois | 10/97 | 46/61 |
+
+### Lacrado, segunda medida, depois do ajuste
+
+| Verificador | Falsas aprovações | Paráfrases mantidas | negacao | tempo | acao_oposta | numero_data | troca_termo | outra |
+|---|---|---|---|---|---|---|---|---|
+| regras, antes do ajuste | 157/645 (24%) | 347/558 (62%) | 14/110 | 5/112 | 38/112 | 1/112 | 41/111 | 58/88 |
+| regras, depois do ajuste | **89/645 (14%)** | 376/558 (67%) | 11/110 | 3/112 | 24/112 | 0/112 | 10/111 | 41/88 |
+| kmemo 2.5.0 vocabulário pt + short-questions | 278/645 (43%) | **382/558 (68%)** | 70/110 | 58/112 | 47/112 | 2/112 | 27/111 | 74/88 |
+
+- As regras deixam passar menos de um terço das armadilhas que o melhor Kmemo deixa (89 contra 278) e ganham dele em todas as categorias.
+- Nas paráfrases, ficaram 6 atrás do Kmemo (376 contra 382, 1 ponto percentual). O critério de saída da etapa 2, empatar ou superar nos dois números, quase fecha, mas não fecha.
+- O lacrado foi medido duas vezes. A segunda medida é menos limpa que a primeira, porque saber o resultado da primeira guiou o que ajustar (as categorias, não os pares). A validação interna previa 10% de falsas aprovações e 75% de paráfrases; o lacrado deu 14% e 67%, o que mostra que ainda há algum ajuste ao estilo do desenvolvimento.
+- O ponto fraco continua sendo `outra` (41/88): escopo, quem faz a ação e caso específico contra geral.
+- O teste final pequeno do repositório não mudou nas armadilhas (0/65) e manteve 49/54 paráfrases.
+
 ## Limites destes números
 
 - 311 dos 401 pares, incluindo os do teste final, foram escritos por um assistente de IA, que depois escreveu as regras e os vocabulários. O teste final não foi consultado durante o ajuste, mas tem o mesmo estilo e os mesmos termos do desenvolvimento, então a vantagem sobre o Kmemo está superestimada. O vocabulário do Kmemo, por outro lado, não foi ajustado a estes pares.
 - Pares de outras pessoas (`origem: contribuicao`) ainda faltam e são o teste mais honesto. Quando chegarem, a tabela deve ser separada por origem.
+- Novas medidas do lacrado gastam mais um pouco da validade dele. Antes de uma terceira, o melhor é escrever um conjunto cego novo.
 - No dataset do repositório, todos os pares são do mesmo domínio e do mesmo estilo de escrita. No conjunto cego, escritores e revisores são o mesmo modelo de IA. A concordância entre eles (1.714 de 1.718 pares) mostra pares claros, mas não substitui revisão humana.
