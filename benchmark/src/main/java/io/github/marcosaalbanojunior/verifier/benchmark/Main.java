@@ -1,5 +1,6 @@
 package io.github.marcosaalbanojunior.verifier.benchmark;
 
+import io.github.marcosaalbanojunior.verifier.RuleBasedVerifier;
 import io.github.marcosaalbanojunior.verifier.Verdict;
 import io.github.marcosaalbanojunior.verifier.Verifier;
 import java.nio.file.Path;
@@ -24,6 +25,7 @@ public final class Main {
     static Map<String, Verifier> verifiers() {
         Map<String, Verifier> verifiers = new LinkedHashMap<>();
         verifiers.put("sem verificação", (cached, incoming) -> Verdict.approve("sem-verificacao", "aprova tudo"));
+        verifiers.put("regras", RuleBasedVerifier.portuguese());
         return verifiers;
     }
 
