@@ -20,7 +20,9 @@ class TermSwapRuleTest {
             "Qual a garantia do celular? | Qual a garantia do fone?",
             "Qual o prazo para trocar um tênis? | Qual o prazo para devolver um tênis?",
             "Como falar com o vendedor? | Como falar com o fabricante?",
-            "Como devolver um produto comprado no site? | Como devolver um produto comprado na loja física?"
+            "Como devolver um produto comprado no site? | Como devolver um produto comprado na loja física?",
+            "Posso pagar a fatura com CPF? | Posso pagar a fatura com CNPJ?",
+            "Qual o prazo de entrega para Recife? Moro no centro. | Qual o prazo de entrega para Natal? Moro no centro."
     })
     void rejectsASwappedTerm(String a, String b) {
         assertThat(rule.reject(Question.of(a), Question.of(b))).isPresent();
@@ -35,7 +37,12 @@ class TermSwapRuleTest {
             "Os preços do site valem na loja? | O preço da loja física é o mesmo do site?",
             "Vocês vendem para empresas? | Dá para comprar como pessoa jurídica?",
             "Posso trocar o tamanho da camiseta? | É possível trocar a camiseta por outro tamanho?",
-            "Qual o valor do frete? | Quanto custa o frete?"
+            "Qual o valor do frete? | Quanto custa o frete?",
+            "a net caiu, oq eu faço? | Minha internet caiu. Quais providências devo tomar?",
+            "Qual é o telefone do SAC? | Para qual número ligo para falar com o atendimento?",
+            "Como cancelar o pacote Premium Filmes? | Quero tirar o Premium Filmes da minha TV",
+            "o cupom da R$10 off? | o cupom vale dez reais de desconto?",
+            "Quanto de internet ainda tenho no celular? | Onde vejo o saldo de dados móveis?"
     })
     void keepsTheSameTerms(String a, String b) {
         assertThat(rule.reject(Question.of(a), Question.of(b))).isEmpty();

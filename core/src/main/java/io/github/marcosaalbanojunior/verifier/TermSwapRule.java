@@ -26,8 +26,10 @@ public final class TermSwapRule implements Rule {
     private record Term(Pattern pattern, String value) {}
 
     private static final Map<String, List<Term>> CLASSES = new LinkedHashMap<>();
-    private static final Pattern UPPERCASE = Pattern.compile("\\p{Lu}");
-    private static final Pattern DIGIT = Pattern.compile("\\d");
+    /** Nome próprio: maiúscula seguida de ao menos uma minúscula ("Salvador", "TelaMax"). Siglas como TV e CNPJ ficam de fora. */
+    private static final Pattern PROPER_NOUN = Pattern.compile("\\p{Lu}\\p{L}*\\p{Ll}\\p{L}*(-\\p{L}+)*");
+    /** Sigla: duas ou mais maiúsculas, sem minúscula. */
+    private static final Pattern ACRONYM = Pattern.compile("\\p{Lu}{2,}");
 
     static {
         term("pagamento", "pix", "pix");
@@ -66,7 +68,7 @@ public final class TermSwapRule implements Rule {
             term("produto", product + "(s|es)?", product);
         }
         term("produto", "maquina de lavar", "maquina-de-lavar");
-        term("produto", "moveis", "movel");
+        term("produto", "(?<!dados )moveis", "movel");
         term("produto", "eletronicos", "eletronico");
 
         term("material", "couro", "couro");
@@ -111,6 +113,12 @@ public final class TermSwapRule implements Rule {
         if (!incoming.tokens().containsAll(properNouns(cached)) || !cached.tokens().containsAll(properNouns(incoming))) {
             return Optional.of("um nome próprio aparece em só uma das perguntas");
         }
+        Set<String> acronymsA = acronyms(cached);
+        Set<String> acronymsB = acronyms(incoming);
+        if (!acronymsA.isEmpty() && !acronymsB.isEmpty() && !acronymsA.containsAll(acronymsB)
+                && !acronymsB.containsAll(acronymsA)) {
+            return Optional.of("uma sigla foi trocada por outra");
+        }
         for (Map.Entry<String, List<Term>> type : CLASSES.entrySet()) {
             Set<String> a = values(type.getValue(), cached);
             Set<String> b = values(type.getValue(), incoming);
@@ -121,17 +129,31 @@ public final class TermSwapRule implements Rule {
         return Optional.empty();
     }
 
-    /** Palavras com maiúscula fora do início da pergunta, sem algarismos (110V é número). */
+    /** Palavras com maiúscula fora do início de uma frase. Siglas, números (110V) e "R$" não contam. */
     static Set<String> properNouns(Question question) {
         Set<String> nouns = new TreeSet<>();
         List<String> cased = question.casedTokens();
-        for (int i = 1; i < cased.size(); i++) {
-            String token = cased.get(i);
-            if (UPPERCASE.matcher(token).find() && !DIGIT.matcher(token).find()) {
+        for (int i = 0; i < cased.size(); i++) {
+            if (!question.startsSentence(i) && PROPER_NOUN.matcher(cased.get(i)).matches()) {
                 nouns.add(question.tokens().get(i));
             }
         }
         return nouns;
+    }
+
+    /**
+     * Siglas da pergunta. Só contam como troca quando cada pergunta tem uma que a outra não tem: uma
+     * sigla sozinha costuma ser só outro jeito de dizer ("SAC" e "atendimento", "TV" e "televisão").
+     */
+    static Set<String> acronyms(Question question) {
+        Set<String> acronyms = new TreeSet<>();
+        List<String> cased = question.casedTokens();
+        for (int i = 0; i < cased.size(); i++) {
+            if (ACRONYM.matcher(cased.get(i)).matches()) {
+                acronyms.add(question.tokens().get(i));
+            }
+        }
+        return acronyms;
     }
 
     private static Set<String> values(List<Term> terms, Question question) {

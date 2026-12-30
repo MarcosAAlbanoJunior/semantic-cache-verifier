@@ -27,4 +27,14 @@ class QuestionTest {
         assertThat(Question.of("Tem entrega em São Paulo?").casedTokens())
                 .containsExactly("Tem", "entrega", "em", "São", "Paulo");
     }
+
+    @Test
+    void marksTheWordsThatOpenASentence() {
+        Question question = Question.of("A net caiu. Quais providências? Moro em Natal");
+        assertThat(question.startsSentence(0)).isTrue();
+        assertThat(question.startsSentence(3)).isTrue();
+        assertThat(question.startsSentence(5)).isTrue();
+        assertThat(question.startsSentence(4)).isFalse();
+        assertThat(question.startsSentence(7)).isFalse();
+    }
 }
