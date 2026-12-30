@@ -21,7 +21,11 @@ public final class OppositeActionRule implements Rule {
             Opposites.of("abr(ir|e|o|em|a)", "fech(ar|a|o|am|e)|encerr\\w*"),
             Opposites.of("aceit\\w*", "recus\\w*"),
             Opposites.of("aprov\\w*", "reprov\\w*|recus\\w*"),
-            Opposites.of("adicion\\w*|inclu\\w*", "remov\\w*|exclu\\w*|tir(ar|o|a|e)|apag\\w*"),
+            Opposites.of("adicion(ar|o|a|e|ei)|inclu(ir|o|a|i|e)|coloc(ar|o|a|e)|cadastr(ar|o|a|e)|salv(ar|o|a|e)"
+                            + "|assin(ar|o|e)|contrat(ar|o|e)|ativ(ar|o|e)|inscrev(er|o|a)|junt(ar|e|ei|amos)"
+                            + "|acrescent\\w*",
+                    "remov\\w*|exclu\\w*|tir(ar|o|a|e)|retir(ar|o|a|e)|apag\\w*|cancel\\w*|desativ\\w*"
+                            + "|descadastr\\w*|separ(ar|o|a|e)|esvazi\\w*|limp\\w*"),
             Opposites.of("aument\\w*", "diminu\\w*|reduz\\w*"),
             Opposites.of("entr(ar|o|a)", "sa(ir|io|i|ia)"),
             Opposites.of("login", "logout"),
@@ -34,10 +38,13 @@ public final class OppositeActionRule implements Rule {
             Opposites.of("paus\\w*|suspend\\w*", "retom\\w*|reativ\\w*"),
             Opposites.of("import\\w*", "export\\w*"),
             Opposites.of("inici\\w*|comec\\w*", "interromp\\w*"),
-            Opposites.of("salv(ar|o|e)", "esvazi\\w*|limp\\w*"),
-            Opposites.of("assin(ar|o|e)|contrat(ar|o|e)|ativ(ar|o|e)|inscrev(er|o|a)", "cancel\\w*|desativ\\w*"),
             Opposites.of("antecip\\w*", "adi(ar|o|e)"),
-            Opposites.of("ganh\\w*", "perd\\w*"),
+            Opposites.of("ganh\\w*", "perd\\w*|gast\\w*"),
+            Opposites.of("upgrade", "downgrade"),
+            Opposites.of("nacion\\w*|domestic\\w*", "internacion\\w*"),
+            Opposites.of("gross[oa]s?", "fin[oa]s?"),
+            Opposites.of("grandes?", "pequen[oa]s?"),
+            Opposites.of("silencios[oa]s?", "barulhent[oa]s?"),
             Opposites.of("envi(ar|o|e)", "receb\\w*"),
             Opposites.of("sub(ir|o|a)", "baix(ar|o|a)"));
 
