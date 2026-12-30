@@ -23,14 +23,18 @@ public final class TemporalRule implements Rule {
         add("(fim|fins) de semana", "sabado", "domingo");
         add("dias? de semana|dias? ute?is|durante a semana", "dia-util");
         add("(mes|ano|semana|natal|pedido|fatura) passad[oa]|antig[oa]s?", "passado");
-        add("(este|esta|neste|nesta|deste|desta) (mes|ano|semana|natal|fatura)|atual|atualmente", "atual");
+        add("(este|esta|neste|nesta|deste|desta) (mes|ano|semana|natal|fatura)|(mes|ano|ciclo|fatura) atual|atualmente", "atual");
         add("proxim[oa]s?|que vem|seguinte", "proximo");
         add("ultim[oa]s?", "ultimo");
+        add("na hora (de|da|do|em que|que)|nas? horas? (de|da|do)|ate (hoje|agora)", new String[0]);
+        add("antes do (prazo|vencimento)|antecip\\w*|adiant\\w*", "adiantado");
+        add("ate que horas?|ate as|ate o horario|horario limite", "ate");
+        add("a partir (das|da hora|de que horas?|do horario)", "a-partir");
         add("na hora|na mesma hora|imediatamente|no ato", "imediato");
-        add("durante o dia", "dia");
+        add("durante o dia|diurn[oa]s?", "dia");
         add("de manha|pela manha|da manha|manhas?", "manha");
         add("(a|de|da|pela) tarde", "tarde");
-        add("noites?", "noite");
+        add("noites?|noturn[oa]s?", "noite");
         add("madrugadas?", "madrugada");
         add("segunda-feira", "segunda");
         add("tercas?(-feira)?", "terca");
@@ -39,19 +43,19 @@ public final class TemporalRule implements Rule {
         add("sextas?(-feira)?", "sexta");
         add("sabados?", "sabado");
         add("domingos?", "domingo");
+        add("vesperas?", "vespera");
         add("feriados?", "feriado");
         add("antes", "antes");
         add("depois|apos", "depois");
         add("durante", "durante");
         add("fora d[oe] (periodo|horario|epoca|prazo)", "fora");
-        add("hoje", "hoje");
+        add("hoje|hj", "hoje");
         add("ontem", "ontem");
         add("amanha", "amanha");
         add("(?<!\\be )agora", "agora");
         add("inicio|comeco", "inicio");
         add("fim|final", "fim");
-        add("atras\\w*", "atrasado");
-        add("adiant\\w*", "adiantado");
+        add("atras\\w+|vencid[oa]s?|passou do (vencimento|prazo)", "atrasado");
     }
 
     private static void add(String regex, String... moments) {
