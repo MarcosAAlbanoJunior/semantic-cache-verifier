@@ -42,6 +42,8 @@ class TermSwapRuleTest {
             "Qual é o telefone do SAC? | Para qual número ligo para falar com o atendimento?",
             "Como cancelar o pacote Premium Filmes? | Quero tirar o Premium Filmes da minha TV",
             "o cupom da R$10 off? | o cupom vale dez reais de desconto?",
+            "Como antecipo as parcelas de uma compra no cartão? | Quero adiantar as parcelas de uma compra no crédito.",
+            "meu pedido veio trocado | recebi um produto diferente do que comprei",
             "Quanto de internet ainda tenho no celular? | Onde vejo o saldo de dados móveis?"
     })
     void keepsTheSameTerms(String a, String b) {

@@ -85,7 +85,6 @@ public final class TermSwapRule implements Rule {
         term("pos-venda", "troc\\w*", "troca");
         term("pos-venda", "devol\\w*", "devolucao");
         term("pos-venda", "reenvi\\w*", "reenvio");
-        term("pos-venda", "compr\\w*", "compra");
 
         term("cliente", "pessoa juridica|empresas?|cnpj", "pessoa-juridica");
         term("cliente", "pessoa fisica", "pessoa-fisica");
@@ -122,11 +121,20 @@ public final class TermSwapRule implements Rule {
         for (Map.Entry<String, List<Term>> type : CLASSES.entrySet()) {
             Set<String> a = values(type.getValue(), cached);
             Set<String> b = values(type.getValue(), incoming);
+            dropGeneric(a, b);
+            dropGeneric(b, a);
             if (!a.isEmpty() && !b.isEmpty() && !b.containsAll(a) && !a.containsAll(b)) {
                 return Optional.of("um termo do tipo " + type.getKey() + " foi trocado");
             }
         }
         return Optional.empty();
+    }
+
+    /** "cartão" é genérico diante de "crédito" ou "débito": "parcelada no cartão" e "no crédito" não é troca. */
+    private static void dropGeneric(Set<String> values, Set<String> other) {
+        if (other.contains("credito") || other.contains("debito")) {
+            values.remove("cartao");
+        }
     }
 
     /** Palavras com maiúscula fora do início de uma frase. Siglas, números (110V) e "R$" não contam. */
