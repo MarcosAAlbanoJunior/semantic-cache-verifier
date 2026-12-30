@@ -1,0 +1,51 @@
+# Roadmap
+
+Verificador de cache semântico em português do Brasil, para a JVM. Recebe duas perguntas e responde se a resposta de uma pode ser reaproveitada para a outra.
+
+> **Repositório público e open source.** Não inclua dados pessoais, credenciais nem informações de empregadores ou clientes. Veja [`CONTRIBUTING.md`](CONTRIBUTING.md).
+
+As etapas avançam por critério de saída, não por data. As decisões e seus motivos ficam em [`docs/adr`](docs/adr).
+
+## 1. Benchmark
+
+- [ ] Ampliar os 90 pares iniciais para cerca de 400, no domínio de suporte de e-commerce
+- [ ] Incluir pares escritos por outras pessoas, sempre com situações fictícias
+- [ ] Separar 30% dos pares como teste final, sem consultá-los durante o desenvolvimento
+- [ ] Registrar a linha de base com o Kmemo
+
+**Critério de saída:** um comando gera a tabela de resultados.
+
+## 2. Regras em Java 25
+
+- [ ] Núcleo sem dependência de Spring
+- [ ] Resultado com motivo: aprovada ou rejeitada, e por qual regra
+- [ ] Regras de negação, tempo, ação oposta e números
+
+**Critério de saída:** empatar ou superar o Kmemo com vocabulário português no conjunto de teste final.
+
+## 3. Integração
+
+- [ ] Starter Spring Boot
+- [ ] Modo sombra: registra a decisão sem alterar a resposta
+- [ ] Decisões visíveis no trace do OpenTelemetry, sem o texto das perguntas por padrão
+
+**Critério de saída:** cerca de 100 decisões reais revisadas fora do repositório, dentro do limite de falsas aprovações definido em ADR.
+
+## 4. Modelo local (condicional)
+
+- [ ] Avaliar um modelo ONNX nos casos que as regras deixam passar
+- [ ] Medir latência p95 e memória na JVM
+
+**Critério de entrada no projeto:** cortar pelo menos metade das falsas aprovações restantes, com perda pequena de paráfrases. Se entrar, será um módulo opcional.
+
+## 5. Publicação
+
+- [ ] README com resultados, comparação e erros conhecidos
+- [ ] Artefatos no Maven Central
+- [ ] Dataset público
+
+## Fora do escopo
+
+- Armazenar respostas ou substituir a biblioteca de cache
+- Perguntas que dependem do usuário ou do histórico da conversa
+- Outros idiomas
