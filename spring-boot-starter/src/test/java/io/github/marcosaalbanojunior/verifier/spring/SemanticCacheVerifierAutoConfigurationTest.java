@@ -55,4 +55,17 @@ class SemanticCacheVerifierAutoConfigurationTest {
             assertThat(context.getBean(CacheReuseGate.class)).isSameAs(gate);
         });
     }
+
+    @Test
+    void enforceComesFromConfiguration() {
+        runner.withPropertyValues("semantic-cache-verifier.mode=enforce").run(context ->
+                assertThat(context.getBean(CacheReuseGate.class)
+                        .allows("Posso cancelar antes do envio?", "Posso cancelar depois do envio?")).isFalse());
+    }
+
+    @Test
+    void anInvalidModeStopsTheApplication() {
+        runner.withPropertyValues("semantic-cache-verifier.mode=talvez").run(context ->
+                assertThat(context).hasFailed());
+    }
 }

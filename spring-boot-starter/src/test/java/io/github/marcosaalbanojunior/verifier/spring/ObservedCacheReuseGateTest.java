@@ -22,28 +22,49 @@ class ObservedCacheReuseGateTest {
 
     @Test
     void shadowAllowsEvenWhenTheVerifierRejects() {
-        assertThat(gate(REJECTS).allows(CACHED, INCOMING)).isTrue();
+        assertThat(gate(REJECTS, Mode.SHADOW).allows(CACHED, INCOMING)).isTrue();
 
         assertDecision("rejected", "tempo", "shadow");
     }
 
     @Test
     void recordsAnApproval() {
-        assertThat(gate(APPROVES).allows(CACHED, INCOMING)).isTrue();
+        assertThat(gate(APPROVES, Mode.SHADOW).allows(CACHED, INCOMING)).isTrue();
 
         assertDecision("approved", "sem-diferenca", "shadow");
     }
 
     @Test
     void shadowAllowsWhenTheVerifierFailsAndDoesNotRecordTheMessage() {
-        assertThat(gate(FAILS).allows(CACHED, INCOMING)).isTrue();
+        assertThat(gate(FAILS, Mode.SHADOW).allows(CACHED, INCOMING)).isTrue();
 
         assertDecision("error", "none", "shadow");
         TestObservationRegistryAssert.assertThat(registry).hasSingleObservationThat().doesNotHaveError();
     }
 
-    private CacheReuseGate gate(Verifier verifier) {
-        return new ObservedCacheReuseGate(verifier, registry);
+    @Test
+    void enforceAppliesTheRejection() {
+        assertThat(gate(REJECTS, Mode.ENFORCE).allows(CACHED, INCOMING)).isFalse();
+
+        assertDecision("rejected", "tempo", "enforce");
+    }
+
+    @Test
+    void enforceAppliesTheApproval() {
+        assertThat(gate(APPROVES, Mode.ENFORCE).allows(CACHED, INCOMING)).isTrue();
+
+        assertDecision("approved", "sem-diferenca", "enforce");
+    }
+
+    @Test
+    void enforceRejectsWhenTheVerifierFails() {
+        assertThat(gate(FAILS, Mode.ENFORCE).allows(CACHED, INCOMING)).isFalse();
+
+        assertDecision("error", "none", "enforce");
+    }
+
+    private CacheReuseGate gate(Verifier verifier, Mode mode) {
+        return new ObservedCacheReuseGate(verifier, registry, mode);
     }
 
     private void assertDecision(String outcome, String rule, String mode) {
