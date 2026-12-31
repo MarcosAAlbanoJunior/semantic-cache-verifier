@@ -5,3 +5,7 @@ Verificador de cache semântico em português do Brasil, para a JVM. Recebe duas
 - [Roadmap](ROADMAP.md)
 - [Decisões (ADRs)](docs/adr)
 - [Como contribuir](CONTRIBUTING.md)
+
+## Licença
+
+[Apache License 2.0](LICENSE).

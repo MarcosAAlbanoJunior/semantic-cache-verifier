@@ -12,6 +12,13 @@
     <name>semantic-cache-verifier</name>
     <description>Verificador de cache semântico em português do Brasil, para a JVM.</description>
 
+    <licenses>
+        <license>
+            <name>Apache-2.0</name>
+            <url>https://www.apache.org/licenses/LICENSE-2.0.txt</url>
+        </license>
+    </licenses>
+
     <modules>
         <module>core</module>
         <module>benchmark</module>

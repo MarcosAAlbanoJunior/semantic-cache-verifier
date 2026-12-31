@@ -2,6 +2,8 @@
 
 Este repositório é open source e público. Tudo o que entra em código, testes, documentação, issues, pull requests e histórico do Git pode ser lido e copiado por qualquer pessoa.
 
+Ao contribuir, você concorda em licenciar sua contribuição sob a [Apache License 2.0](LICENSE).
+
 ## O que nunca entra no repositório
 
 - Dados pessoais reais: nome, CPF, e-mail, telefone, endereço, número de pedido ou de conta
