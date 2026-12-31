@@ -52,7 +52,7 @@ O 0/157 mostra que as listas foram ajustadas a este conjunto. Ele não serve com
 
 A etapa 2 listava negação, tempo, ação oposta e números. Sem uma regra para `troca_termo` (Pix e boleto, celular e fone), essa categoria ficava em 32/32 no desenvolvimento e a meta não fechava. Por isso entrou a regra de troca de termo, com nomes próprios e classes de termos de e-commerce. Ela é a regra mais presa ao domínio e a que mais vai precisar de manutenção.
 
-## Conjunto cego (1.714 pares, fora do repositório)
+## Conjunto cego (1.714 pares)
 
 Para medir sem o viés de quem escreveu as regras, 8 agentes de IA escreveram pares sem acesso ao repositório, às regras ou aos vocabulários. Cada agente teve um segmento e um jeito de escrever diferentes:
 
@@ -65,7 +65,7 @@ Para medir sem o viés de quem escreveu as regras, 8 agentes de IA escreveram pa
 - assinaturas e telecom
 - marketplace, com perguntas de comprador e de vendedor
 
-Outros 8 agentes, também cegos, rotularam cada par de novo, com a ordem embaralhada e sem ver o rótulo original. Os 4 pares em que eles discordaram do escritor saíram. Os pares ficam fora do repositório: 30% para desenvolvimento e 70% lacrados. Só números agregados e ids saem do lacrado.
+Outros 8 agentes, também cegos, rotularam cada par de novo, com a ordem embaralhada e sem ver o rótulo original. Os 4 pares em que eles discordaram do escritor saíram. Os 30% de desenvolvimento (511 pares) estão em [`cego-desenvolvimento.jsonl`](../benchmark/dados/cego-desenvolvimento.jsonl), e os 70% lacrados ficam fora do repositório. Só números agregados e ids saem do lacrado.
 
 O conjunto tem uma categoria nova, `outra`. Nela a resposta difere por escopo, por quem faz a ação, pelo caso específico contra o geral ou por uma condição extra.
 

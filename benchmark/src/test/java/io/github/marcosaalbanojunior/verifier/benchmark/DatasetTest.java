@@ -20,11 +20,13 @@ class DatasetTest {
 
     private final List<Pair> development = PairsFile.read(DATA.resolve("desenvolvimento.jsonl"));
     private final List<Pair> finalTest = PairsFile.read(DATA.resolve("teste-final.jsonl"));
+    private final List<Pair> blind = PairsFile.read(DATA.resolve("cego-desenvolvimento.jsonl"));
 
     @Test
-    void idsAreUniqueAcrossBothFiles() {
+    void idsAreUniqueAcrossAllFiles() {
         List<Pair> all = new ArrayList<>(development);
         all.addAll(finalTest);
+        all.addAll(blind);
 
         assertThat(all).extracting(Pair::id).doesNotHaveDuplicates();
     }
@@ -38,6 +40,15 @@ class DatasetTest {
             assertThat(pair.category()).isIn(CATEGORIES);
             assertThat(pair.reuse()).isEqualTo(pair.category().equals("parafrase"));
             assertThat(pair.origin()).isIn("mantenedor", "contribuicao", "ia");
+        });
+    }
+
+    @Test
+    void blindPairsAreMarkedAsSuch() {
+        assertThat(blind).hasSize(511).allSatisfy(pair -> {
+            assertThat(pair.origin()).isEqualTo("ia-cega");
+            assertThat(pair.profile()).isNotEmpty();
+            assertThat(pair.reuse()).isEqualTo(pair.category().equals("parafrase"));
         });
     }
 
