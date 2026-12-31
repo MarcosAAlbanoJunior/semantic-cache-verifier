@@ -60,4 +60,13 @@ class RuleBasedVerifierTest {
         assertThat(verdict.approved()).isFalse();
         assertThat(verdict.rule()).isEqualTo("negacao");
     }
+
+    @Test
+    void rejectsQuestionsThatAreTooLong() {
+        String limit = "a".repeat(RuleBasedVerifier.MAX_LENGTH);
+
+        assertThat(RuleBasedVerifier.portuguese().verify(limit, limit).approved()).isTrue();
+        assertThat(RuleBasedVerifier.portuguese().verify(limit + "a", "a").rule()).isEqualTo("tamanho");
+        assertThat(RuleBasedVerifier.portuguese().verify("a", limit + "a").rule()).isEqualTo("tamanho");
+    }
 }

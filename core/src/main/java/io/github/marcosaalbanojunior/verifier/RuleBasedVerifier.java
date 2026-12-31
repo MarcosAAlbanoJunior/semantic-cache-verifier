@@ -12,6 +12,12 @@ public final class RuleBasedVerifier implements Verifier {
     /** Nome da "regra" de uma aprovação: nenhuma regra viu diferença. */
     public static final String NO_DIFFERENCE = "sem-diferenca";
 
+    /** Nome da "regra" que recusa perguntas acima de {@link #MAX_LENGTH}. */
+    public static final String TOO_LONG = "tamanho";
+
+    /** Acima disto não é uma pergunta de cache, e o custo das regras cresce mais rápido que o texto. */
+    public static final int MAX_LENGTH = 2_000;
+
     private final List<Rule> rules;
 
     public RuleBasedVerifier(List<Rule> rules) {
@@ -27,6 +33,9 @@ public final class RuleBasedVerifier implements Verifier {
 
     @Override
     public Verdict verify(String cached, String incoming) {
+        if (cached.length() > MAX_LENGTH || incoming.length() > MAX_LENGTH) {
+            return Verdict.reject(TOO_LONG, "pergunta com mais de " + MAX_LENGTH + " caracteres");
+        }
         Question a = Question.of(cached);
         Question b = Question.of(incoming);
         for (Rule rule : rules) {

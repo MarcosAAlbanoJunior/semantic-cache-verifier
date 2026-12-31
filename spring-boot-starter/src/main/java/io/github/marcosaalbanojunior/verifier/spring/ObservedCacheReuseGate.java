@@ -39,7 +39,7 @@ final class ObservedCacheReuseGate implements CacheReuseGate {
             Verdict verdict = verifier.verify(cached, incoming);
             approved = verdict.approved();
             record(observation, approved ? "approved" : "rejected", verdict.rule());
-        } catch (RuntimeException e) {
+        } catch (RuntimeException | StackOverflowError e) {
             // Só a classe: a mensagem da exceção pode conter o texto das perguntas.
             LOG.warn("O verificador falhou com {}", e.getClass().getName());
             record(observation, "error", "none");

@@ -3,6 +3,8 @@ package io.github.marcosaalbanojunior.verifier;
 import static org.assertj.core.api.Assertions.assertThat;
 
 import org.junit.jupiter.api.Test;
+import org.junit.jupiter.params.ParameterizedTest;
+import org.junit.jupiter.params.provider.ValueSource;
 
 class QuestionTest {
 
@@ -36,5 +38,11 @@ class QuestionTest {
         assertThat(question.startsSentence(5)).isTrue();
         assertThat(question.startsSentence(4)).isFalse();
         assertThat(question.startsSentence(7)).isFalse();
+    }
+
+    @ParameterizedTest
+    @ValueSource(strings = {"a-", "1,", "a ", "1 "})
+    void aHugeRepetitiveQuestionDoesNotOverflowTheStack(String piece) {
+        assertThat(Question.of(piece.repeat(20_000)).tokens()).isNotEmpty();
     }
 }

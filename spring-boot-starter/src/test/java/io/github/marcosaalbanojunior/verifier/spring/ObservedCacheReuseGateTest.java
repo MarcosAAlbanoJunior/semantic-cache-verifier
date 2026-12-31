@@ -88,4 +88,14 @@ class ObservedCacheReuseGateTest {
                 .hasLowCardinalityKeyValue("semantic.cache.verifier.rule", rule)
                 .hasLowCardinalityKeyValue("semantic.cache.verifier.mode", mode);
     }
+
+    @Test
+    void aStackOverflowInTheVerifierIsAFailureLikeAnyOther() {
+        Verifier overflows = (cached, incoming) -> {
+            throw new StackOverflowError();
+        };
+
+        assertThat(gate(overflows, Mode.SHADOW).allows(CACHED, INCOMING)).isTrue();
+        assertDecision("error", "none", "shadow");
+    }
 }
