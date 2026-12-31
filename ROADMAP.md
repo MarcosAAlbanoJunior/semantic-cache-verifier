@@ -25,11 +25,11 @@ As etapas avançam por critério de saída, não por data. As decisões e seus m
 
 ## 3. Integração
 
-- [ ] Starter Spring Boot
-- [ ] Modo sombra: registra a decisão sem alterar a resposta
-- [ ] Decisões visíveis no trace do OpenTelemetry, sem o texto das perguntas por padrão
+- [x] Starter Spring Boot ([como usar](spring-boot-starter/README.md))
+- [x] Modo sombra: registra a decisão sem alterar a resposta
+- [x] Decisões visíveis no trace do OpenTelemetry, sem o texto das perguntas por padrão
 
-**Critério de saída:** cerca de 100 decisões reais revisadas fora do repositório, dentro do limite de falsas aprovações definido em ADR.
+**Critério de saída:** cerca de 100 decisões reais revisadas fora do repositório, dentro do limite de falsas aprovações do [ADR-0004](docs/adr/0004-limite-de-falsas-aprovacoes.md).
 
 ## 4. Modelo local (condicional)
 
