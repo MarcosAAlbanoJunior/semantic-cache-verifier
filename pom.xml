@@ -21,6 +21,7 @@
 
     <modules>
         <module>core</module>
+        <module>spring-boot-starter</module>
         <module>benchmark</module>
     </modules>
 
@@ -30,6 +31,7 @@
         <junit.version>6.0.3</junit.version>
         <assertj.version>3.27.7</assertj.version>
         <archunit.version>1.4.1</archunit.version>
+        <spring-boot.version>4.2.1</spring-boot.version>
     </properties>
 
     <dependencyManagement>
