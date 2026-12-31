@@ -2,13 +2,20 @@
 
 Liga o verificador a uma aplicação Spring Boot 4.2 com Java 25. O desenho e os motivos estão no [ADR-0005](../docs/adr/0005-starter-com-observation-e-modo-sombra.md).
 
-Ainda não há versão publicada no Maven Central. Para testar, rode `./mvnw install` na raiz do repositório.
+A versão 0.1.0 está no [JitPack](https://jitpack.io), que compila a partir da tag. Ela ainda não está no Maven Central.
 
 ```xml
+<repositories>
+    <repository>
+        <id>jitpack</id>
+        <url>https://jitpack.io</url>
+    </repository>
+</repositories>
+
 <dependency>
-    <groupId>io.github.marcosaalbanojunior</groupId>
+    <groupId>com.github.MarcosAAlbanoJunior.semantic-cache-verifier</groupId>
     <artifactId>semantic-cache-verifier-spring-boot-starter</artifactId>
-    <version>0.1.0</version>
+    <version>v0.1.0</version>
 </dependency>
 ```
 
