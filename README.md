@@ -4,6 +4,7 @@ Verificador de cache semântico em português do Brasil, para a JVM. Recebe duas
 
 - [Roadmap](ROADMAP.md)
 - [Decisões (ADRs)](docs/adr)
+- [Starter Spring Boot](spring-boot-starter/README.md)
 - [Como contribuir](CONTRIBUTING.md)
 
 ## Licença

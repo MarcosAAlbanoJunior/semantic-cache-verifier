@@ -25,6 +25,6 @@ public class SemanticCacheVerifierAutoConfiguration {
     CacheReuseGate cacheReuseGate(Verifier verifier, ObjectProvider<ObservationRegistry> registry,
             SemanticCacheVerifierProperties properties) {
         return new ObservedCacheReuseGate(verifier, registry.getIfAvailable(() -> ObservationRegistry.NOOP),
-                properties.mode());
+                properties.mode(), properties.observation().includeQuestions());
     }
 }

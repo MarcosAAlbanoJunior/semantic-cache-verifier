@@ -16,11 +16,13 @@ final class ObservedCacheReuseGate implements CacheReuseGate {
     private final Verifier verifier;
     private final ObservationRegistry registry;
     private final Mode mode;
+    private final boolean includeQuestions;
 
-    ObservedCacheReuseGate(Verifier verifier, ObservationRegistry registry, Mode mode) {
+    ObservedCacheReuseGate(Verifier verifier, ObservationRegistry registry, Mode mode, boolean includeQuestions) {
         this.verifier = verifier;
         this.registry = registry;
         this.mode = mode;
+        this.includeQuestions = includeQuestions;
     }
 
     @Override
@@ -28,6 +30,10 @@ final class ObservedCacheReuseGate implements CacheReuseGate {
         Observation observation = Observation.createNotStarted(DecisionAttributes.NAME, registry)
                 .lowCardinalityKeyValue(DecisionAttributes.MODE, mode.name().toLowerCase(Locale.ROOT))
                 .start();
+        if (includeQuestions) {
+            observation.highCardinalityKeyValue(DecisionAttributes.CACHED_QUESTION, String.valueOf(cached))
+                    .highCardinalityKeyValue(DecisionAttributes.INCOMING_QUESTION, String.valueOf(incoming));
+        }
         boolean approved = false;
         try {
             Verdict verdict = verifier.verify(cached, incoming);

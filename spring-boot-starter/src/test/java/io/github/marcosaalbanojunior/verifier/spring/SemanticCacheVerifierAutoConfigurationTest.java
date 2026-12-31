@@ -68,4 +68,18 @@ class SemanticCacheVerifierAutoConfigurationTest {
         runner.withPropertyValues("semantic-cache-verifier.mode=talvez").run(context ->
                 assertThat(context).hasFailed());
     }
+
+    @Test
+    void includeQuestionsComesFromConfiguration() {
+        TestObservationRegistry registry = TestObservationRegistry.create();
+        runner.withBean(ObservationRegistry.class, () -> registry)
+                .withPropertyValues("semantic-cache-verifier.observation.include-questions=true")
+                .run(context -> {
+                    context.getBean(CacheReuseGate.class).allows("guardada", "nova");
+
+                    TestObservationRegistryAssert.assertThat(registry).hasSingleObservationThat()
+                            .hasHighCardinalityKeyValue("semantic.cache.verifier.question.cached", "guardada")
+                            .hasHighCardinalityKeyValue("semantic.cache.verifier.question.incoming", "nova");
+                });
+    }
 }

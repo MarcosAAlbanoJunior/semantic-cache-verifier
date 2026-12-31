@@ -15,5 +15,11 @@ public final class DecisionAttributes {
     /** Modo de operação em que a decisão foi tomada. */
     public static final String MODE = "semantic.cache.verifier.mode";
 
+    /** Pergunta guardada no cache. Só existe com {@code semantic-cache-verifier.observation.include-questions}. */
+    public static final String CACHED_QUESTION = "semantic.cache.verifier.question.cached";
+
+    /** Pergunta nova. Só existe com {@code semantic-cache-verifier.observation.include-questions}. */
+    public static final String INCOMING_QUESTION = "semantic.cache.verifier.question.incoming";
+
     private DecisionAttributes() {}
 }

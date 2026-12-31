@@ -63,8 +63,17 @@ class ObservedCacheReuseGateTest {
         assertDecision("error", "none", "enforce");
     }
 
+    @Test
+    void questionsAreHighCardinalityAndOnlyRecordedWhenAsked() {
+        new ObservedCacheReuseGate(REJECTS, registry, Mode.SHADOW, true).allows(CACHED, INCOMING);
+
+        TestObservationRegistryAssert.assertThat(registry).hasSingleObservationThat()
+                .hasHighCardinalityKeyValue("semantic.cache.verifier.question.cached", CACHED)
+                .hasHighCardinalityKeyValue("semantic.cache.verifier.question.incoming", INCOMING);
+    }
+
     private CacheReuseGate gate(Verifier verifier, Mode mode) {
-        return new ObservedCacheReuseGate(verifier, registry, mode);
+        return new ObservedCacheReuseGate(verifier, registry, mode, false);
     }
 
     private void assertDecision(String outcome, String rule, String mode) {
