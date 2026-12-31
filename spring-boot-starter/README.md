@@ -31,6 +31,18 @@ if (gate.allows(candidate.question(), question)) {
 
 Para trocar as regras ou o gate, declare o seu próprio bean `Verifier` ou `CacheReuseGate`.
 
+## Revisar antes de ligar o `enforce`
+
+O [ADR-0004](../docs/adr/0004-limite-de-falsas-aprovacoes.md) pede no máximo 2 falsas aprovações em 100 aprovações reais, revisadas por uma pessoa.
+
+1. Rode em `shadow` com `include-questions=true` e exporte os traces com o file exporter do OpenTelemetry Collector, em JSON. A aplicação precisa gravar todos os spans: `management.tracing.sampling.probability=1.0`.
+2. Na raiz deste repositório, rode `./revisao.sh sortear <traces.jsonl> <pasta> <semente>`. Os traces e a pasta precisam ficar fora de qualquer repositório Git.
+3. Preencha `revisao.jsonl` com `true` ou `false`, sem abrir o `gabarito.jsonl`.
+4. Rode `./revisao.sh avaliar <pasta>`.
+5. Se reprovar, corrija as regras, publique a correção e colete num arquivo de traces novo, só com decisões da versão corrigida. No novo `sortear`, passe a pasta da amostra reprovada depois da semente, para os pares dela não entrarem de novo.
+
+Em `shadow`, a aplicação continua usando a resposta guardada mesmo quando o verificador a recusaria.
+
 ## O que é registrado
 
 Cada decisão é uma `Observation` do Micrometer chamada `semantic.cache.verifier.decision`. Ela vira span e métrica se a aplicação tiver tracing e métricas configurados.

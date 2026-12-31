@@ -29,6 +29,13 @@
             <artifactId>jackson-databind</artifactId>
             <version>3.1.8</version>
         </dependency>
+        <!-- Só para conferir que os nomes lidos nos traces são os que o starter grava. -->
+        <dependency>
+            <groupId>io.github.marcosaalbanojunior</groupId>
+            <artifactId>semantic-cache-verifier-spring-boot-starter</artifactId>
+            <version>${project.version}</version>
+            <scope>test</scope>
+        </dependency>
     </dependencies>
 
     <build>
