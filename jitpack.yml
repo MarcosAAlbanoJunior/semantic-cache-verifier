@@ -1,0 +1,6 @@
+# O JitPack compila as versões a partir das tags. O benchmark não é publicado.
+before_install:
+  - sdk install java 25.0.5.1+2-tem
+  - sdk use java 25.0.5.1+2-tem
+install:
+  - ./mvnw -B install -DskipTests -pl core,spring-boot-starter -am

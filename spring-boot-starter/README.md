@@ -8,7 +8,7 @@ Ainda não há versão publicada no Maven Central. Para testar, rode `./mvnw ins
 <dependency>
     <groupId>io.github.marcosaalbanojunior</groupId>
     <artifactId>semantic-cache-verifier-spring-boot-starter</artifactId>
-    <version>0.1.0-SNAPSHOT</version>
+    <version>0.1.0</version>
 </dependency>
 ```
 
