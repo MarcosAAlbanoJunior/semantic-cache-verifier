@@ -1,6 +1,6 @@
 # ADR-0001: Construir um verificador, não um cache semântico
 
-- **Status:** Proposta
+- **Status:** Aceita
 - **Data:** 2026-12-29
 
 > Documento público. Não inclua dados sensíveis nem informações internas de empresas. Veja [`CONTRIBUTING.md`](../../CONTRIBUTING.md).
